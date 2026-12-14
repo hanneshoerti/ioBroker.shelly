@@ -241,6 +241,8 @@ See [documentation (en)](https://github.com/iobroker-community-adapters/ioBroker
 -->
 ### **WORK IN PROGRESS**
 
+- (hanneshoerti) Fixed HTTP polling of Gen2+ devices with authentication enabled when the request contains quoted parameters (e.g. role based virtual components of "Powered by Shelly" devices) - the device rejected every request (#1800)
+- (hanneshoerti) Top AC Portable EV Charger: values are now updated live via MQTT, state `Charger.WorkState` got readable state names (#1800)
 - (Schimi1983) MQTT devices which connect via the same IP address (e.g. behind a range extender) no longer disturb each other
 - (@GermanBluefox) Corrected the roles of energy counters, apparent power, the current cover position, configuration switches (e.g. eco mode, debug mode, access point) and BLE sensor values, so that visualizations and voice assistants recognize the devices better
 - (@GermanBluefox) Added state `unreach` to every device, the inverse of `online`, so that visualizations and voice assistants show when a device is not reachable
